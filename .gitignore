@@ -43,6 +43,7 @@ youtube_transcripts/
 .cache/
 input/
 input_csvs/
+archive/
 *.log
 *.csv
 !**/test_data/*.csv
